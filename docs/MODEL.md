@@ -1,6 +1,6 @@
 # ISO 8601 Week Calendar · model
 
-[Complete reference](reference/README.md) · [Rebuild and test](reference/REBUILD.md) · [Coverage register](reference/COVERAGE.md)
+[Reference manual, reconstruction and verification (PDF)](GUIDE.pdf)
 
 ISO week dates give whole weeks to a single week-year. This is useful for reporting when a week crosses January. Monday is weekday one, Sunday is seven. The first week contains 4 January and therefore the first Thursday of the civil year.
 

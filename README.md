@@ -2,11 +2,8 @@
 
 ISO week dates give whole weeks to a single week-year. This is useful for reporting when a week crosses January. Monday is weekday one, Sunday is seven. The first week contains 4 January and therefore the first Thursday of the civil year.
 
-The InfiltratorOS calendar resource `iso-week` implements the [ISO 8601 Week Calendar reference](docs/reference/README.md). The reference covers the selected historical convention, calculations, numerical limits, worked examples, vocabulary, public interface and sources.
+The InfiltratorOS calendar resource `iso-week` implements the rules in the [ISO 8601 Week Calendar manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure, tests and sources.
 
-- [Offline reconstruction and independent testing](docs/reference/REBUILD.md)
-- [Feature and evidence register](docs/reference/COVERAGE.md)
-- [Illustrated reading guide](docs/GUIDE.pdf)
 - [Source history](SOURCE.md)
 
 ## Build and verify

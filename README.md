@@ -4,6 +4,7 @@ ISO week dates give whole weeks to a single week-year. This is useful for report
 
 The InfiltratorOS calendar resource `iso-week` implements the rules in the [ISO 8601 Week Calendar manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure, tests and sources.
 
+- [History, cultural use, regional variants and annotated sources](docs/HISTORY.md) · also in the [manual](docs/GUIDE.pdf#page=13) from page 13
 - [Source history](SOURCE.md)
 
 ## Build and verify

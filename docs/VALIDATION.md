@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `860e78b3f5e0`. See the [current build and test](../README.md#build-and-test).
+
 # ISO 8601 Week Calendar — copy validation
 
 ## Completed checks

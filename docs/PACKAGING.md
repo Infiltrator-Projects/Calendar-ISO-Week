@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `860e78b3f5e0`. See the [current packaging](../README.md#packaging).
+
 # ISO 8601 Week Calendar packaging
 
 Version: `VERSION`. Package: `infiltrator-calendar-iso-week`.

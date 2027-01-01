@@ -23,3 +23,7 @@ The portable resource is `build/ISO 8601 Week Calendar.so`. Use `make deb` in a 
 ## Model boundary
 
 Avoid Sunday-first conventions and week zero. The interface reuses month for week and day for weekday. The short and full forms are identical.
+
+## Installed files
+
+The portable and native packages install `/System/Libraries/Calendars/ISO 8601 Week.so` and `/System/Resources/Manuals/Calendars/ISO 8601 Week.pdf`. The package identifier remains `calendar-iso-week`.
